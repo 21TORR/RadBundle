@@ -1,3 +1,10 @@
+3.6.1
+=====
+
+* (improvement) Allow passing `BackedEnum`s to `BaseController::denyAccessUnlessGranted()`.
+* (improvement) Require PHP 8.5.
+
+
 3.6.0
 =====
 

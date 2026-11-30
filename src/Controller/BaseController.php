@@ -94,6 +94,23 @@ abstract class BaseController extends AbstractController
 	}
 
 	/**
+	 * Allow to pass BackedEnums to the helper, but transform to the string while doing that.
+	 */
+	protected function denyAccessUnlessGranted (
+		mixed $attribute,
+		mixed $subject = null,
+		string $message = 'Access Denied.',
+	) : void
+	{
+		if ($attribute instanceof \BackedEnum)
+		{
+			$attribute = $attribute->value;
+		}
+
+		parent::denyAccessUnlessGranted($attribute, $subject, $message);
+	}
+
+	/**
 	 * @inheritDoc
 	 */
 	public static function getSubscribedServices () : array
