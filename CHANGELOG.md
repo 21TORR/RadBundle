@@ -1,3 +1,9 @@
+3.6.1
+=====
+
+* (improvement) Allow passing `BackedEnum`s to `BaseController::denyAccessUnlessGranted()`.
+
+
 3.6.0
 =====
 
