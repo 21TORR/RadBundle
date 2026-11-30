@@ -11,7 +11,7 @@
 	],
 	"homepage": "https://github.com/21TORR/RadBundle",
 	"require": {
-		"php": ">= 8.4",
+		"php": ">= 8.5",
 		"ext-json": "*",
 		"21torr/bundle-helpers": "^2.2",
 		"21torr/html-builder": "^2.1",
