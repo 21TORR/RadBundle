@@ -18,6 +18,7 @@ final readonly class DoctrineChangeChecker
 		private ManagerRegistry $managerRegistry,
 	)
 	{
+		/** @phpstan-ignore-next-line todoBy.sfDeprecation */
 		trigger_deprecation(
 			"21torr/rad",
 			"3.4.6",

@@ -100,8 +100,8 @@ abstract class BaseController extends AbstractController
 		mixed $attribute,
 		mixed $subject = null,
 		string $message = 'Access Denied.',
-	) : void {
-
+	) : void
+	{
 		if ($attribute instanceof \BackedEnum)
 		{
 			$attribute = $attribute->value;
@@ -109,7 +109,6 @@ abstract class BaseController extends AbstractController
 
 		parent::denyAccessUnlessGranted($attribute, $subject, $message);
 	}
-
 
 	/**
 	 * @inheritDoc
